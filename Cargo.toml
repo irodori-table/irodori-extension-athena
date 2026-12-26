@@ -1,6 +1,6 @@
 [package]
 name = "irodori-extension-athena"
-version = "0.1.6"
+version = "0.1.7-alpha.1"
 edition = "2021"
 license = "0BSD"
 description = "Native Irodori Table connector extension for Athena."
@@ -23,7 +23,7 @@ name = "irodori_extension_athena"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.6" }
+irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.7-alpha.1" }
 aws-config = "1"
 aws-credential-types = "1"
 # `default-features = false` with an explicit HTTPS client keeps the SDK off
